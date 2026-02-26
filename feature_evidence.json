@@ -1,0 +1,156 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-build-a-video-seo-score-analyzer-tool-allow-the-user-to-input-a-video-title-description-and-tags-then-compute-and-display-a-seo-score-0-100-based-on-keyword-density-tag-count-description-length-and-title-length-heuristics",
+      "featureTitle": "Build a Video SEO Score Analyzer tool: allow the user to input a video title, description, and tags, then compute and display a SEO score (0–100) based on keyword density, tag count, description length, and title length heuristics.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/SeoScoreAnalyzer.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-keyword-research-tag-suggestion-tool-user-enters-a-seed-keyword-and-receives-a-list-of-related-keyword-suggestions-with-simulated-search-volume-and-competition-ratings-user-can-save-keywords-to-the-backend",
+      "featureTitle": "Build a Keyword Research & Tag Suggestion tool: user enters a seed keyword and receives a list of related keyword suggestions with simulated search volume and competition ratings. User can save keywords to the backend.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/KeywordResearch.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-competitor-channel-tracker-allow-users-to-add-competitor-youtube-channel-names-and-urls-store-them-in-the-backend-display-them-in-a-list-and-allow-deletion-of-entries",
+      "featureTitle": "Build a Competitor Channel Tracker: allow users to add competitor YouTube channel names and URLs, store them in the backend, display them in a list, and allow deletion of entries.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/CompetitorTracker.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-trending-topics-dashboard-display-a-curated-list-of-trending-youtube-topic-categories-with-simulated-trend-scores-and-growth-indicators-allow-users-to-manually-add-custom-trending-topics-to-the-backend-stored-list",
+      "featureTitle": "Build a Trending Topics Dashboard: display a curated list of trending YouTube topic categories with simulated trend scores and growth indicators. Allow users to manually add custom trending topics to the backend-stored list.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/TrendingTopics.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-best-time-to-post-recommendations-panel-display-a-static-heatmap-style-grid-showing-recommended-upload-times-by-day-of-week-and-hour-of-day-with-highlighted-peak-windows-based-on-general-youtube-audience-activity-data",
+      "featureTitle": "Build a Best Time to Post recommendations panel: display a static heatmap-style grid showing recommended upload times by day of week and hour of day, with highlighted peak windows based on general YouTube audience activity data.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/BestTimeToPost.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-a-dark-modern-analytics-dashboard-visual-theme-inspired-by-professional-saas-tools-use-a-dark-navy-charcoal-base-with-vivid-accent-colors-e-g-red-and-gold-to-evoke-youtube-energy-clean-sans-serif-typography-and-card-based-layout-with-subtle-glows-or-gradients-apply-this-theme-consistently-across-all-pages-and-components",
+      "featureTitle": "Design a dark, modern analytics-dashboard visual theme inspired by professional SaaS tools. Use a dark navy/charcoal base with vivid accent colors (e.g., red and gold to evoke YouTube energy), clean sans-serif typography, and card-based layout with subtle glows or gradients. Apply this theme consistently across all pages and components.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-sidebar-or-top-navigation-allowing-users-to-switch-between-the-five-main-tools-seo-score-analyzer-keyword-research-competitor-tracker-trending-topics-and-best-time-to-post",
+      "featureTitle": "Build a sidebar or top navigation allowing users to switch between the five main tools: SEO Score Analyzer, Keyword Research, Competitor Tracker, Trending Topics, and Best Time to Post.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-generate-a-logo-image-for-tubeboost-seo-a-bold-play-button-icon-fused-with-an-upward-trending-arrow-in-vivid-red-and-gold-on-a-dark-background-suitable-for-use-as-the-app-s-header-logo",
+      "featureTitle": "Generate a logo image for TubeBoost SEO: a bold play-button icon fused with an upward trending arrow, in vivid red and gold on a dark background, suitable for use as the app's header logo.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Header.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

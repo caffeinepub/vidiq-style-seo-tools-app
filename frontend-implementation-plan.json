@@ -1,0 +1,184 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "YouTube SEO Tools App (VidIQ-inspired) - Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-2",
+      "summary": "Build Video SEO Score Analyzer tool with score computation and actionable tips",
+      "acceptanceCriteria": [
+        "User can enter a video title, description, and comma-separated tags.",
+        "A SEO score from 0 to 100 is computed and displayed.",
+        "Breakdown of score components (title, description, tags) is shown.",
+        "Actionable tips are shown for each weak area (e.g., 'Add more tags', 'Lengthen your description')."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/SeoScoreAnalyzer.tsx",
+          "operation": "create",
+          "description": "Create SEO Score Analyzer component with input fields for video title, description, and tags. Call backend's calculateSeoScore method and display the score (0-100) with a visual progress indicator. Show breakdown of score components and actionable tips based on weak areas. Use dark theme styling with red/gold accents."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the SeoScoreAnalyzer component into the app routing or main view so it is accessible via navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Build Keyword Research & Tag Suggestion tool with simulated suggestions and save capability",
+      "acceptanceCriteria": [
+        "User can type a seed keyword and trigger a search.",
+        "At least 8–12 related keyword suggestions are generated and displayed.",
+        "Each suggestion shows a simulated search volume and a competition label (Low / Medium / High).",
+        "User can save selected keywords to the backend with a single click.",
+        "Saved keywords are listed in a 'Saved Keywords' section."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/KeywordResearch.tsx",
+          "operation": "create",
+          "description": "Create Keyword Research component with a seed keyword input field. Generate 8-12 related keyword suggestions on the frontend with simulated search volume (random numbers) and competition levels (Low/Medium/High). Display each suggestion in a card with a save button that calls backend's saveKeyword method. Fetch and display saved keywords using getAllKeywords backend method in a separate 'Saved Keywords' section."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the KeywordResearch component into the app routing or main view so it is accessible via navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Build Competitor Channel Tracker with add, list, and delete capabilities",
+      "acceptanceCriteria": [
+        "User can add a competitor channel entry with a name and URL.",
+        "All saved competitors are listed with their name and a clickable link to the URL.",
+        "User can delete a competitor entry.",
+        "Data persists across page reloads via backend storage."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/CompetitorTracker.tsx",
+          "operation": "create",
+          "description": "Create Competitor Tracker component with input fields for competitor name and URL. Call backend's addCompetitorChannel method on submit. Fetch and display all competitors using getAllCompetitorChannels backend method. Render each competitor as a card with a clickable link and a delete button that calls removeCompetitorChannel backend method. Refresh list after add/delete operations."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the CompetitorTracker component into the app routing or main view so it is accessible via navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Build Trending Topics Dashboard with pre-seeded topics, trend scores, and custom topic addition",
+      "acceptanceCriteria": [
+        "A set of pre-seeded trending topics is shown on first load.",
+        "Each topic displays a trend score and a growth direction indicator (up/down/stable).",
+        "User can add a custom trending topic to the list.",
+        "Custom topics are persisted in the backend."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/TrendingTopics.tsx",
+          "operation": "create",
+          "description": "Create Trending Topics Dashboard component. On mount, fetch topics from backend using getTrendingTopics method. If empty, display a pre-seeded frontend list of 5-8 topics with simulated trend scores (0-100). For each topic, show the trend score and a growth indicator (up/down/stable arrow) based on score ranges. Include an input field and button to add custom topics via addTrendingTopic backend method. Refresh list after addition."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the TrendingTopics component into the app routing or main view so it is accessible via navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Build Best Time to Post recommendations panel with static heatmap grid",
+      "acceptanceCriteria": [
+        "A 7-day × 24-hour grid is rendered showing activity intensity.",
+        "Peak time windows are visually highlighted (e.g., darker color = better time).",
+        "A legend explains the color scale.",
+        "The panel is responsive and readable on standard screen sizes."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BestTimeToPost.tsx",
+          "operation": "create",
+          "description": "Create Best Time to Post component displaying a static 7-day by 24-hour heatmap grid. Use frontend-only simulated data to assign activity intensity values to each time slot. Render the grid with color-coded cells (darker = better time to post). Include a legend explaining the color scale. Ensure responsive design using CSS Grid or Flexbox. Apply dark theme styling."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the BestTimeToPost component into the app routing or main view so it is accessible via navigation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Design dark, modern analytics-dashboard visual theme with consistent styling",
+      "acceptanceCriteria": [
+        "All pages use a consistent dark background (charcoal or navy tones).",
+        "Accent colors (e.g., vivid red and gold) are used for highlights, buttons, and score indicators.",
+        "Typography is clean and readable with a modern sans-serif font.",
+        "All tool sections use consistent card components with visible hierarchy.",
+        "No light-mode inconsistencies are visible."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global styles to establish a dark theme with charcoal/navy background. Define CSS custom properties for primary accent colors (vivid red and gold) and apply them to buttons, highlights, and score indicators. Set a clean sans-serif font family (e.g., Inter or system font stack). Ensure all base elements follow the dark theme."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme to include custom dark background colors (charcoal, navy) and accent colors (vivid red, gold). Configure default color palette to support the dark analytics-dashboard aesthetic. Ensure all component styling adheres to the custom theme."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Build sidebar or top navigation to switch between the five main tools",
+      "acceptanceCriteria": [
+        "Navigation items are clearly labeled for each tool.",
+        "The active tool section is visually highlighted in the nav.",
+        "Navigation is accessible on both desktop and mobile screen sizes.",
+        "Switching tools does not require a page reload."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Navigation.tsx",
+          "operation": "create",
+          "description": "Create Navigation component with links or tabs for the five main tools: SEO Score Analyzer, Keyword Research, Competitor Tracker, Trending Topics, and Best Time to Post. Highlight the active tool using state or URL-based logic. Ensure responsive design (sidebar on desktop, collapsible menu on mobile). Apply dark theme styling with red/gold accents for active states."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Integrate the Navigation component into the main App layout. Set up client-side routing or state-based view switching so that clicking a navigation item displays the corresponding tool component without page reload."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Wire generated TubeBoost SEO logo image into the app header",
+      "acceptanceCriteria": [
+        "The logo image is rendered in the app header.",
+        "The image is served from frontend/public/assets/generated.",
+        "The logo is clearly visible against the dark theme background."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "create",
+          "description": "Create Header component displaying the TubeBoost SEO logo. Reference the generated logo image at frontend/public/assets/generated/tuboost-logo.dim_256x256.png. Ensure the logo is visible against the dark background and sized appropriately for the header. Include app title text next to the logo."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the Header component into the main App layout so it appears at the top of every view. Ensure the header remains fixed or prominent across all tool views."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-26T15:39:21.360Z",
+  "summary": "The diff implements most of the required features: backend actor (REQ-1), SEO Score Analyzer (REQ-2), Keyword Research (REQ-3), Competitor Tracker (REQ-4), Trending Topics (REQ-5), Best Time to Post (REQ-6), dark theme (REQ-7), navigation (REQ-8), and logo usage (REQ-9). However, several specific acceptance criteria are not fully met, and the logo image file itself is not present in the diff.",
+  "missing_requirements": [
+    {
+      "id": "REQ-1",
+      "requirement": "Backend stores tag suggestion lists keyed by a query string.",
+      "reason": "The backend/main.mo actor has no data structure or methods for storing tag suggestion lists keyed by a query string. Keywords are stored individually but there is no tag list storage.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "id": "REQ-1",
+      "requirement": "Backend stores trending topic records with a timestamp.",
+      "reason": "The backend stores trending topics as (Text, Int) tuples where Int appears to be a trend score, not a timestamp. The requirement specifies topic name and timestamp as fields. There is a getTimestamp function but topics are not stored with timestamps.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "id": "REQ-1",
+      "requirement": "All data persists across canister upgrades.",
+      "reason": "The backend uses var declarations with List.empty() but there are no stable variables or pre/postupgrade hooks to persist data across canister upgrades.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "requirement": "The logo image file must be served from frontend/public/assets/generated (tuboost-logo.dim_256x256.png).",
+      "reason": "The Header.tsx references /assets/generated/tuboost-logo.dim_256x256.png, but no image file is present in the diff. The image file itself was not added.",
+      "evidence": [
+        "frontend/src/components/Header.tsx"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "A getTimestamp() query function is exposed publicly on the backend actor.",
+      "reason": "The build request does not require a standalone getTimestamp endpoint; timestamps were only mentioned as metadata for trending topic records.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "description": "The calculateSeoScore backend function enforces a Runtime.trap if score exceeds 100.",
+      "reason": "The requirement only asks for a score 0-100 computation; the trap pattern is not requested and could cause unexpected failures if the heuristic formula ever produces a value over 100.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    }
+  ],
+  "confidence": 0.82,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/BestTimeToPost.tsx",
+    "frontend/src/components/CompetitorTracker.tsx",
+    "frontend/src/components/Header.tsx",
+    "frontend/src/components/KeywordResearch.tsx",
+    "frontend/src/components/SeoScoreAnalyzer.tsx",
+    "frontend/src/components/TrendingTopics.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

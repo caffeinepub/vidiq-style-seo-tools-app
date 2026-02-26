@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Building a YouTube SEO tools app inspired by VidIQ, featuring keyword research, tag suggestions, video SEO scoring, competitor tracking, and trending topics dashboard.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Bold play-button icon fused with an upward trending arrow, vivid red and gold gradient colors on a dark charcoal background, modern flat design style (tuboost-logo.dim_256x256.png)",
+  "existing_features": [
+    {
+      "id": "feature-build-a-video-seo-score-analyzer-tool-allow-the-user-to-input-a-video-title-description-and-tags-then-compute-and-display-a-seo-score-0-100-based-on-keyword-density-tag-count-description-length-and-title-length-heuristics",
+      "title": "Build a Video SEO Score Analyzer tool: allow the user to input a video title, description, and tags, then compute and display a SEO score (0–100) based on keyword density, tag count, description length, and title length heuristics.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-keyword-research-tag-suggestion-tool-user-enters-a-seed-keyword-and-receives-a-list-of-related-keyword-suggestions-with-simulated-search-volume-and-competition-ratings-user-can-save-keywords-to-the-backend",
+      "title": "Build a Keyword Research & Tag Suggestion tool: user enters a seed keyword and receives a list of related keyword suggestions with simulated search volume and competition ratings. User can save keywords to the backend.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-competitor-channel-tracker-allow-users-to-add-competitor-youtube-channel-names-and-urls-store-them-in-the-backend-display-them-in-a-list-and-allow-deletion-of-entries",
+      "title": "Build a Competitor Channel Tracker: allow users to add competitor YouTube channel names and URLs, store them in the backend, display them in a list, and allow deletion of entries.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-trending-topics-dashboard-display-a-curated-list-of-trending-youtube-topic-categories-with-simulated-trend-scores-and-growth-indicators-allow-users-to-manually-add-custom-trending-topics-to-the-backend-stored-list",
+      "title": "Build a Trending Topics Dashboard: display a curated list of trending YouTube topic categories with simulated trend scores and growth indicators. Allow users to manually add custom trending topics to the backend-stored list.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-best-time-to-post-recommendations-panel-display-a-static-heatmap-style-grid-showing-recommended-upload-times-by-day-of-week-and-hour-of-day-with-highlighted-peak-windows-based-on-general-youtube-audience-activity-data",
+      "title": "Build a Best Time to Post recommendations panel: display a static heatmap-style grid showing recommended upload times by day of week and hour of day, with highlighted peak windows based on general YouTube audience activity data.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-dark-modern-analytics-dashboard-visual-theme-inspired-by-professional-saas-tools-use-a-dark-navy-charcoal-base-with-vivid-accent-colors-e-g-red-and-gold-to-evoke-youtube-energy-clean-sans-serif-typography-and-card-based-layout-with-subtle-glows-or-gradients-apply-this-theme-consistently-across-all-pages-and-components",
+      "title": "Design a dark, modern analytics-dashboard visual theme inspired by professional SaaS tools. Use a dark navy/charcoal base with vivid accent colors (e.g., red and gold to evoke YouTube energy), clean sans-serif typography, and card-based layout with subtle glows or gradients. Apply this theme consistently across all pages and components.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-sidebar-or-top-navigation-allowing-users-to-switch-between-the-five-main-tools-seo-score-analyzer-keyword-research-competitor-tracker-trending-topics-and-best-time-to-post",
+      "title": "Build a sidebar or top navigation allowing users to switch between the five main tools: SEO Score Analyzer, Keyword Research, Competitor Tracker, Trending Topics, and Best Time to Post.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-a-logo-image-for-tubeboost-seo-a-bold-play-button-icon-fused-with-an-upward-trending-arrow-in-vivid-red-and-gold-on-a-dark-background-suitable-for-use-as-the-app-s-header-logo",
+      "title": "Generate a logo image for TubeBoost SEO: a bold play-button icon fused with an upward trending arrow, in vivid red and gold on a dark background, suitable for use as the app's header logo.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Video SEO score analyzer",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Tag suggestions and keyword research tool",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Competitor channel tracking",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Trending topics dashboard",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Best time to post recommendations",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Create a backend actor that stores and manages SEO data including: saved keywords with search volume and competition scores, tag lists associated with a session, competitor channel entries, and trending topic records with timestamps.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "VidIQ-style SEO Tools App",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

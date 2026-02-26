@@ -1,0 +1,12 @@
+{
+  "frontend/src/index.css": "Global styles with a dark analytics dashboard theme using OKLCH color tokens — charcoal/navy backgrounds, vivid red and gold accents, Inter font, custom scrollbar, and utility classes for glows and gradients.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with Inter font family, custom brand colors (red/gold), surface color tokens, enhanced border radii, card/glow box shadows, and animation keyframes for the dark dashboard theme.",
+  "frontend/src/hooks/useQueries.ts": "All React Query hooks for backend integration — keyword CRUD, competitor channel CRUD, trending topics CRUD, and SEO score calculation mutations.",
+  "frontend/src/components/Header.tsx": "Sticky app header with TubeBoost logo, gradient title, and responsive navigation (desktop inline nav + mobile hamburger menu) with active tool highlighting.",
+  "frontend/src/components/SeoScoreAnalyzer.tsx": "Video SEO Score Analyzer with inputs for title, description, tags, and focus keyword; calls backend calculateSeoScore, displays a 0–100 score with visual progress, breakdown by component, and actionable improvement tips.",
+  "frontend/src/components/KeywordResearch.tsx": "Keyword Research tool that generates 8–12 related keyword suggestions with simulated search volume and competition levels from a seed keyword; allows saving keywords to the backend and displays a saved keywords panel.",
+  "frontend/src/components/CompetitorTracker.tsx": "Competitor Channel Tracker with add/delete functionality; stores channels in the backend and displays them as cards with avatar initials, clickable links, and hover-reveal delete buttons.",
+  "frontend/src/components/TrendingTopics.tsx": "Trending Topics Dashboard that seeds 7 pre-built topics on first load, fetches from backend, displays trend scores with growth indicators (rising/stable/declining), and allows adding custom topics.",
+  "frontend/src/components/BestTimeToPost.tsx": "Best Time to Post panel with top-4 peak time summary cards, a 7×24 color-coded activity heatmap grid with legend, and 6 posting strategy tips — all frontend-only with simulated data.",
+  "frontend/src/App.tsx": "Main app component with state-based tool switching between the 5 SEO tools, responsive layout with header/main/footer, Sonner toast provider, and branded footer with caffeine.ai attribution."
+}

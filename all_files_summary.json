@@ -1,0 +1,21 @@
+{
+  "backend/main.mo": "Motoko actor implementing the backend for a YouTube SEO tool, providing functions to calculate SEO scores, manage keywords, track competitor channels, and store trending topics.",
+  "feature_evidence.json": "Feature evidence report mapping five app features (SEO analyzer, keyword research, competitor tracker, trending topics, best time to post) to their corresponding frontend source files and test IDs.",
+  "frontend-file-summaries.txt": "JSON document containing one-sentence summaries of each frontend source file, serving as a quick reference for the purpose and content of every component, hook, and style file.",
+  "frontend/index.css": "Tailwind base CSS file defining light and dark mode CSS custom properties (OKLCH color tokens) for backgrounds, surfaces, borders, and chart colors used throughout the app.",
+  "frontend/index.html": "Minimal HTML entry point for the Vite/React app, mounting the React root and loading the main TypeScript module.",
+  "frontend/src/App.tsx": "Root React component that manages active tool state and renders the appropriate tool component (SEO, keywords, competitors, trending, best time) along with the header, footer, and toast provider.",
+  "frontend/src/components/BestTimeToPost.tsx": "Frontend-only component displaying a 7×24 heatmap grid of simulated YouTube audience activity, top-4 peak time summary cards, and posting strategy tips.",
+  "frontend/src/components/CompetitorTracker.tsx": "Competitor Channel Tracker component with a form to add YouTube channel name/URL pairs, displays saved channels as cards with avatar initials and external links, and supports deletion via backend mutations.",
+  "frontend/src/components/Header.tsx": "Renders a sticky top navigation header with a logo and nav items for five tools (SEO, Keywords, Competitors, Trending, Best Time), supporting both desktop and mobile (hamburger) layouts.",
+  "frontend/src/components/KeywordResearch.tsx": "Provides a keyword research UI where users enter a seed keyword to generate mock suggestions with search volume and competition data, and can save keywords via backend queries.",
+  "frontend/src/components/SeoScoreAnalyzer.tsx": "Renders a form for analyzing YouTube video metadata (title, description, tags, focus keyword), computing an SEO score via backend or local fallback, and displaying a breakdown with actionable tips.",
+  "frontend/src/components/TrendingTopics.tsx": "Displays a list of trending YouTube creator topics fetched from the backend, seeds default topics if the backend is empty, and allows users to add custom topics with randomly assigned trend scores.",
+  "frontend/src/hooks/useActor.ts": "Custom hook that creates and caches an ICP backend actor using the current Internet Identity, returning an anonymous actor when unauthenticated and invalidating dependent queries when the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Implements an Internet Identity authentication context provider and hook, managing AuthClient creation, login/logout flow, identity persistence, and exposing login status states to consuming components.",
+  "frontend/src/hooks/useQueries.ts": "Defines React Query hooks for fetching and mutating keywords, competitor channels, trending topics, and SEO score calculations via the backend actor.",
+  "frontend/src/index.css": "Global stylesheet that imports Inter font, sets up Tailwind directives, defines dark-theme CSS custom properties using oklch colors, and adds utility classes for glows and gradients.",
+  "frontend/src/main.tsx": "Application entry point that mounts the React app with QueryClientProvider and InternetIdentityProvider wrapping the root App component.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the theme with oklch-based color tokens, custom fonts, box shadows, border radii, and keyframe animations for the dark analytics dashboard.",
+  "project_state.json": "Project state manifest describing the YouTube SEO tools app's existing features, architectural notes, and image requirements at schema version 1.0.0."
+}
